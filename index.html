@@ -9,7 +9,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Oswald (nagłówki street-food) + Inter (czytelna treść) -->
+    <!-- Google Fonts: Oswald + Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
@@ -42,7 +42,6 @@
     </script>
 
     <style>
-        /* Tło sekcji hero oraz subtelne efekty świetlne */
         .hero-bg {
             background-image: linear-gradient(to bottom, rgba(15, 15, 17, 0.8), rgba(15, 15, 17, 0.96)),
                               url('https://images.unsplash.com/photo-1633321702518-7feccafb94d5?auto=format&fit=crop&w=1920&q=80');
@@ -52,7 +51,6 @@
         .text-glow {
             text-shadow: 0 0 25px rgba(249, 115, 22, 0.45);
         }
-        /* Ukrycie paska przewijania dla zakładek kategorii na urządzeniach mobilnych */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -86,7 +84,6 @@
     <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20">
-                <!-- Logo lokalu -->
                 <a href="#" class="flex items-center gap-3 group">
                     <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-orange to-brand-red flex items-center justify-center text-white text-xl shadow-md group-hover:rotate-6 transition-transform">
                         <i class="fa-solid fa-fire-flame-curved"></i>
@@ -101,7 +98,6 @@
                     </div>
                 </a>
 
-                <!-- Linki nawigacji (Desktop) -->
                 <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
                     <a href="#menu" class="hover:text-brand-orange transition-colors">Menu</a>
                     <a href="#jak-zamowic" class="hover:text-brand-orange transition-colors">Jak zamówić?</a>
@@ -109,7 +105,6 @@
                     <a href="#dojazd" class="hover:text-brand-orange transition-colors">Jak dojechać</a>
                 </nav>
 
-                <!-- Przycisk połączenia oraz przycisk menu mobilnego -->
                 <div class="flex items-center gap-3">
                     <a href="tel:+48739576172" class="hidden sm:inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-fire text-white font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-brand-orange/20 transition-all">
                         <i class="fa-solid fa-phone"></i>
@@ -120,56 +115,60 @@
                     </button>
                 </div>
             </div>
-        </div>
 
-        <!-- Rozwijane menu mobilne -->
-        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-brand-border px-4 pt-2 pb-5 space-y-2">
-            <a href="#menu" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">🔥 Karta Menu</a>
-            <a href="#jak-zamowic" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📞 Jak zamówić (Odbiór osobisty)</a>
-            <a href="#galeria" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📸 Zdjęcia z lokalu</a>
-            <a href="#dojazd" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📍 Jak dojechać (Mapa)</a>
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-brand-border space-y-2 text-sm font-semibold">
+                <a href="#menu" class="mobile-nav-link block py-2 px-3 rounded-xl hover:bg-brand-card text-gray-200">Menu</a>
+                <a href="#jak-zamowic" class="mobile-nav-link block py-2 px-3 rounded-xl hover:bg-brand-card text-gray-200">Jak zamówić?</a>
+                <a href="#galeria" class="mobile-nav-link block py-2 px-3 rounded-xl hover:bg-brand-card text-gray-200">Zdjęcia z lokalu</a>
+                <a href="#dojazd" class="mobile-nav-link block py-2 px-3 rounded-xl hover:bg-brand-card text-gray-200">Jak dojechać</a>
+            </div>
         </div>
     </header>
 
     <!-- ===================================================================== -->
-    <!-- SEKCJA HERO: WIELKI NUMER TELEFONU + ODBIÓR OSOBISTY                   -->
+    <!-- SEKCJA HERO: WIELKI NUMER TELEFONU + ODBIÓR OSOBISTY KOLNO            -->
     <!-- ===================================================================== -->
-    <section class="hero-bg relative py-14 sm:py-24 px-4 border-b border-brand-border">
+    <section class="hero-bg border-b border-brand-border py-14 sm:py-24 px-4">
         <div class="max-w-5xl mx-auto text-center">
-            <div class="inline-flex items-center gap-2 bg-brand-card/90 border border-brand-border px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-brand-gold mb-6">
+            <div class="inline-flex items-center gap-2 bg-brand-card/90 border border-brand-border rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold text-brand-gold mb-6">
                 <i class="fa-solid fa-location-dot text-brand-orange"></i>
                 <span>Plac Wolności 26, 18-500 Kolno • Czynne codziennie 10:00 – 00:00</span>
             </div>
 
             <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-4">
-                Smak Kebab <span class="text-brand-orange text-glow">Kolno</span>
+                SMAK KEBAB <span class="text-brand-orange">KOLNO</span>
             </h1>
 
             <p class="text-gray-300 text-base sm:text-xl max-w-2xl mx-auto mb-8">
-                Świeże porcje przygotowywane na bieżąco. Zadzwoń, złóż zamówienie telefonicznie i odbierz osobiście na miejscu — <strong class="text-white">brak dowozu</strong>.
+                Zadzwoń, zamów na świeżo i odbierz osobiście w lokalu. <strong class="text-white">Brak dowozu</strong> – liczy się szybki odbiór na miejscu!
             </p>
 
-            <!-- Ogromny numer telefonu na środku sekcji hero -->
-            <div class="bg-brand-card/95 border-2 border-brand-orange/70 rounded-3xl p-6 sm:p-8 max-w-xl mx-auto shadow-2xl shadow-brand-orange/15 mb-8">
-                <p class="text-xs sm:text-sm uppercase tracking-widest text-brand-orange font-bold mb-2">
+            <div class="bg-brand-card/95 border-2 border-brand-orange/60 rounded-3xl p-6 sm:p-8 max-w-2xl mx-auto shadow-2xl mb-8">
+                <p class="text-xs sm:text-sm uppercase tracking-widest text-gray-400 font-bold mb-2">
                     Zadzwoń i zamów na odbiór osobisty
                 </p>
-                <a href="tel:+48739576172" class="font-display text-5xl sm:text-7xl font-bold text-white hover:text-brand-gold transition-colors tracking-wider block my-1">
-                    739 576 172
+                <a href="tel:+48739576172" class="inline-flex flex-wrap items-center justify-center gap-3 font-display text-5xl sm:text-7xl font-bold text-brand-gold text-glow hover:scale-[1.02] transition-transform">
+                    <i class="fa-solid fa-phone-volume text-brand-orange text-4xl sm:text-6xl"></i>
+                    <span>739 576 172</span>
                 </a>
-                <p class="text-xs sm:text-sm text-gray-400 mt-2">
-                    Kliknij numer, aby połączyć • Odbiór: Plac Wolności 26, Kolno
+                <p class="text-xs sm:text-sm text-gray-300 mt-3">
+                    <i class="fa-solid fa-store text-brand-orange mr-1"></i>
+                    Odbiór osobisty: <strong>Plac Wolności 26, 18-500 Kolno</strong> • Bez dowozu
                 </p>
             </div>
 
             <div class="flex flex-wrap items-center justify-center gap-4">
-                <a href="#menu" class="bg-brand-orange hover:bg-brand-fire text-white font-bold px-7 py-3.5 rounded-2xl shadow-lg transition-all flex items-center gap-2">
+                <a href="#menu" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-fire text-white font-bold px-7 py-3.5 rounded-2xl shadow-lg transition-all">
                     <i class="fa-solid fa-utensils"></i>
-                    <span>Zobacz pełne menu</span>
+                    <span>Zobacz menu (28 pozycji)</span>
                 </a>
-                <a href="#jak-zamowic" class="bg-brand-card hover:bg-zinc-800 border border-brand-border text-white font-bold px-7 py-3.5 rounded-2xl transition-all flex items-center gap-2">
-                    <i class="fa-solid fa-bag-shopping text-brand-orange"></i>
-                    <span>Jak zamówić? (Odbiór osobisty)</span>
+                <a href="#jak-zamowic" class="inline-flex items-center gap-2 bg-brand-card hover:bg-zinc-800 border border-brand-border text-white font-bold px-7 py-3.5 rounded-2xl transition-all">
+                    <i class="fa-solid fa-list-check text-brand-orange"></i>
+                    <span>Jak zamówić?</span>
+                </a>
+                <a href="#dojazd" class="inline-flex items-center gap-2 bg-brand-card hover:bg-zinc-800 border border-brand-border text-white font-bold px-7 py-3.5 rounded-2xl transition-all">
+                    <i class="fa-solid fa-map-location-dot text-brand-orange"></i>
+                    <span>Jak dojechać</span>
                 </a>
             </div>
         </div>
@@ -190,7 +189,6 @@
                 </p>
             </div>
 
-            <!-- Wyraźny baner informacyjny o braku dowozu -->
             <div class="bg-brand-red/15 border border-brand-red/50 rounded-2xl p-4 sm:p-5 mb-10 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5 text-center sm:text-left">
                     <div class="w-11 h-11 rounded-xl bg-brand-red/25 text-red-400 flex items-center justify-center shrink-0 text-xl">
@@ -206,36 +204,32 @@
                 </a>
             </div>
 
-            <!-- 3 kroki zamówienia -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Krok 1 -->
                 <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
                     <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
                         1
                     </div>
-                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Wybierz danie i zadzwoń</h3>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Wybierz i zadzwoń</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Przejrzyj menu poniżej, wybierz interesujące pozycje oraz rozmiar i zadzwoń pod numer <a href="tel:+48739576172" class="text-brand-gold font-bold hover:underline">739 576 172</a>.
                     </p>
                 </div>
 
-                <!-- Krok 2 -->
                 <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
                     <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
                         2
                     </div>
-                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Przygotujemy na świeżo</h3>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Przygotowujemy na świeżo</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Podczas rozmowy telefonicznej podamy orientacyjny czas przygotowania Twojego zamówienia na odbiór osobisty.
                     </p>
                 </div>
 
-                <!-- Krok 3 -->
                 <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
                     <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
                         3
                     </div>
-                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Odbierz osobiście w Kolnie</h3>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Odbierz osobiście</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
                         Podjedź lub podejdź na <strong class="text-white">Plac Wolności 26, 18-500 Kolno</strong> (czynne 10:00 – 00:00) i odbierz swoje ciepłe zamówienie.
                     </p>
@@ -245,7 +239,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- SEKCJA MENU: 28 POZYCJI W 7 KATEGORIACH + FILTRY + WYSZUKIWARKA       -->
+    <!-- SEKCJA MENU: GÓRNY PASEK KATEGORII ZE STRZAŁKAMI < I > + 28 POZYCJI    -->
     <!-- ===================================================================== -->
     <section id="menu" class="py-16 sm:py-24 px-4">
         <div class="max-w-6xl mx-auto">
@@ -260,7 +254,6 @@
                     </p>
                 </div>
 
-                <!-- Wyszukiwarka na żywo -->
                 <div class="w-full md:w-80 relative">
                     <i class="fa-solid fa-magnifying-glass text-gray-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
                     <input type="text" id="menu-search" placeholder="Szukaj w menu (np. box, pita, mega, 28)..."
@@ -269,35 +262,47 @@
                 </div>
             </div>
 
-            <!-- Zakładki 7 kategorii -->
-            <div id="menu-tabs" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-3 mb-8">
-                <button type="button" data-category="all" class="menu-tab shrink-0 bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Wszystkie (28)
+            <!-- Górny pasek napisów kategorii z wyraźnymi strzałkami < po lewej i > po prawej -->
+            <div class="flex items-center gap-2 sm:gap-3 mb-8 bg-brand-card/70 border border-brand-border rounded-2xl p-2">
+                <button type="button" id="tabs-arrow-left" aria-label="Przesuń kategorie w lewo"
+                        class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-xl bg-brand-card hover:bg-brand-orange text-white border border-brand-border hover:border-brand-orange flex items-center justify-center shadow transition-all cursor-pointer">
+                    <i class="fa-solid fa-chevron-left text-sm sm:text-base"></i>
                 </button>
-                <button type="button" data-category="tortilla-pita" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Tortilla / Pita
-                </button>
-                <button type="button" data-category="amerykanska" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Amerykańska
-                </button>
-                <button type="button" data-category="chilli-cheese" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Chilli Cheese (Mexican)
-                </button>
-                <button type="button" data-category="serowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Tortilla / Pita Sos Serowe
-                </button>
-                <button type="button" data-category="obiadowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Danie Obiadowe
-                </button>
-                <button type="button" data-category="na-grubym" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Na Grubym
-                </button>
-                <button type="button" data-category="box" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
-                    Kebab Box
+
+                <div id="menu-tabs" class="flex-1 flex items-center gap-2.5 overflow-x-auto no-scrollbar scroll-smooth select-none cursor-grab py-0.5">
+                    <button type="button" data-category="all" class="menu-tab shrink-0 bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Wszystkie
+                    </button>
+                    <button type="button" data-category="tortilla-pita" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Tortilla / Pita
+                    </button>
+                    <button type="button" data-category="amerykanska" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Amerykańska
+                    </button>
+                    <button type="button" data-category="chilli-cheese" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Chilli Cheese
+                    </button>
+                    <button type="button" data-category="serowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Sosy serowe
+                    </button>
+                    <button type="button" data-category="obiadowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Danie obiadowe
+                    </button>
+                    <button type="button" data-category="na-grubym" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Na grubym
+                    </button>
+                    <button type="button" data-category="box" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                        Kebab Box
+                    </button>
+                </div>
+
+                <button type="button" id="tabs-arrow-right" aria-label="Przesuń kategorie w prawo"
+                        class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-xl bg-brand-card hover:bg-brand-orange text-white border border-brand-border hover:border-brand-orange flex items-center justify-center shadow transition-all cursor-pointer">
+                    <i class="fa-solid fa-chevron-right text-sm sm:text-base"></i>
                 </button>
             </div>
 
-            <!-- Siatka pozycji menu (wypełniana dynamicznie przez JS) -->
+            <!-- Siatka 28 pozycji menu (wypełniana dynamicznie przez JS) -->
             <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
         </div>
     </section>
@@ -317,22 +322,14 @@
                         Zdjęcia z lokalu
                     </h2>
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=Smak+Kebab+Plac+Wolno%C5%9Bci+26+Kolno" target="_blank" rel="noopener noreferrer" aria-label="Zdjęcia z lokalu — otwórz w mapie" class="inline-flex items-center gap-2 bg-brand-card hover:bg-zinc-800 border border-brand-border text-gray-200 px-5 py-3 rounded-xl text-sm font-semibold transition-colors self-start md:self-auto">
+                <a href="https://www.google.com/maps/search/?api=1&query=Smak+Kebab+Plac+Wolno%C5%9Bci+26+Kolno" target="_blank" rel="noopener noreferrer" aria-label="Zdjęcia z lokalu — otwórz lokalizację w mapach" class="inline-flex items-center gap-2 bg-brand-card hover:bg-zinc-800 border border-brand-border text-gray-200 px-5 py-3 rounded-xl text-sm font-semibold transition-colors self-start md:self-auto">
                     <i class="fa-solid fa-images text-brand-orange"></i>
                     <span>Zdjęcia z lokalu</span>
                     <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
                 </a>
             </div>
 
-            <!--
-                INSTRUKCJA PODMIANY ZDJĘĆ NA WŁASNE ZDJĘCIA Z LOKALU:
-                1. Przygotuj wybrane zdjęcia z lokalu (np. lokal-1.jpg, lokal-2.jpg...)
-                   lub skopiuj bezpośredni adres URL obrazu.
-                2. Podmień wartość atrybutu src="..." w poniższych kartach galerii na własne pliki lub linki.
-                3. Atrybut onerror automatycznie wyświetli czytelny obraz zastępczy z serwisu placehold.co, gdy link będzie niedostępny.
-            -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Zdjęcie 1 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Tortilla / Pita na ciepło (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Tortilla / Pita Smak Kebab Kolno"
@@ -346,7 +343,6 @@
                     </div>
                 </div>
 
-                <!-- Zdjęcie 2 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Kompozycja w stylu Amerykańskim (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Kebab Amerykańska Smak Kebab Kolno"
@@ -360,7 +356,6 @@
                     </div>
                 </div>
 
-                <!-- Zdjęcie 3 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Ostra nuta Chilli Cheese (Mexican) (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Chilli Cheese Mexican Smak Kebab Kolno"
@@ -374,7 +369,6 @@
                     </div>
                 </div>
 
-                <!-- Zdjęcie 4 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Danie Obiadowe na talerzu (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Danie Obiadowe Smak Kebab Kolno"
@@ -388,7 +382,6 @@
                     </div>
                 </div>
 
-                <!-- Zdjęcie 5 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Wygodny Kebab Box na odbiór osobisty (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Kebab Box Smak Kebab Kolno"
@@ -402,7 +395,6 @@
                     </div>
                 </div>
 
-                <!-- Zdjęcie 6 -->
                 <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Plac Wolności 26, 18-500 Kolno (Smak Kebab Kolno)">
                     <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80"
                          alt="Zdjęcia z lokalu - Plac Wolności 26 Kolno"
@@ -435,7 +427,6 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-                <!-- Lewa kolumna: Adres, telefon, godziny otwarcia i trasa -->
                 <div class="lg:col-span-5 bg-brand-card border border-brand-border rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
                     <div class="space-y-6">
                         <div>
@@ -490,10 +481,9 @@
                     </div>
                 </div>
 
-                <!-- Prawa kolumna: Osadzona mini mapka -->
                 <div class="lg:col-span-7 bg-brand-card border border-brand-border rounded-3xl overflow-hidden shadow-xl min-h-[360px] sm:min-h-[440px] relative">
                     <iframe
-                        title="Mini mapa dojazdu – Smak Kebab Kolno, Plac Wolności 26"
+                        title="Mini mapa Google Maps – Smak Kebab Kolno, Plac Wolności 26"
                         src="https://maps.google.com/maps?q=Plac%20Wolno%C5%9Bci%2026%2C%2018-500%20Kolno&t=&z=17&ie=UTF8&iwloc=&output=embed"
                         class="w-full h-full min-h-[360px] sm:min-h-[440px] border-0"
                         loading="lazy"
@@ -568,11 +558,10 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- SKRYPT OBSŁUGUJĄCY MENU, FILTRY, WYSZUKIWARKĘ, LIGHTBOX I NAWIGACJĘ  -->
+    <!-- SKRYPT OBSŁUGUJĄCY MENU, FILTRY, PRZESUWANIE KATEGORII I LIGHTBOX     -->
     <!-- ===================================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // Obsługa rozwijanego menu mobilnego
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
@@ -590,247 +579,46 @@
 
             // Dokładne 28 pozycji menu w 7 kategoriach
             const menuItems = [
-                // 1. TORTILLA / PITA (5 pozycji)
-                {
-                    category: 'tortilla-pita',
-                    categoryLabel: 'TORTILLA / PITA',
-                    name: 'NORMAL',
-                    price: '18 ZŁ',
-                    badge: '',
-                    desc: 'Klasyczny wariant w tortilli lub picie z mięsem, świeżymi dodatkami i wybranym sosem.'
-                },
-                {
-                    category: 'tortilla-pita',
-                    categoryLabel: 'TORTILLA / PITA',
-                    name: 'CLASSIC XL',
-                    price: '23 ZŁ',
-                    badge: 'Popularne',
-                    desc: 'Większa porcja w tortilli lub picie – świetny balans mięsa, warzyw i sosu.'
-                },
-                {
-                    category: 'tortilla-pita',
-                    categoryLabel: 'TORTILLA / PITA',
-                    name: 'CLASSIC MEGA XXL',
-                    price: '29 ZŁ',
-                    badge: '',
-                    desc: 'Bardzo duża porcja w tortilli lub picie dla osób szukających solidnego posiłku.'
-                },
-                {
-                    category: 'tortilla-pita',
-                    categoryLabel: 'TORTILLA / PITA',
-                    name: 'SMAK KEBAB SPECIAL',
-                    price: '35 ZŁ',
-                    badge: 'Special',
-                    desc: 'Rozbudowana wersja firmowa z karty Smak Kebab w tortilli lub picie.'
-                },
-                {
-                    category: 'tortilla-pita',
-                    categoryLabel: 'TORTILLA / PITA',
-                    name: 'NORMAL SAMO MIĘSO',
-                    price: '23 ZŁ',
-                    badge: '',
-                    desc: 'Wariant w tortilli lub picie w wersji samo mięso z wybranym sosem.'
-                },
+                { category: 'tortilla-pita', categoryLabel: 'TORTILLA / PITA', name: 'NORMAL', price: '18 ZŁ', badge: '', desc: 'Klasyczny wariant w tortilli lub picie z mięsem, świeżymi dodatkami i wybranym sosem.' },
+                { category: 'tortilla-pita', categoryLabel: 'TORTILLA / PITA', name: 'CLASSIC XL', price: '23 ZŁ', badge: 'Popularne', desc: 'Większa porcja w tortilli lub picie – świetny balans mięsa, warzyw i sosu.' },
+                { category: 'tortilla-pita', categoryLabel: 'TORTILLA / PITA', name: 'CLASSIC MEGA XXL', price: '29 ZŁ', badge: '', desc: 'Bardzo duża porcja w tortilli lub picie dla osób szukających solidnego posiłku.' },
+                { category: 'tortilla-pita', categoryLabel: 'TORTILLA / PITA', name: 'SMAK KEBAB SPECIAL', price: '35 ZŁ', badge: 'Special', desc: 'Rozbudowana wersja firmowa z karty Smak Kebab w tortilli lub picie.' },
+                { category: 'tortilla-pita', categoryLabel: 'TORTILLA / PITA', name: 'NORMAL SAMO MIĘSO', price: '23 ZŁ', badge: '', desc: 'Wariant w tortilli lub picie w wersji samo mięso z wybranym sosem.' },
 
-                // 2. AMERYKAŃSKA (4 pozycje)
-                {
-                    category: 'amerykanska',
-                    categoryLabel: 'AMERYKAŃSKA',
-                    name: 'MAŁA',
-                    price: '23 ZŁ',
-                    badge: '',
-                    desc: 'Mniejsza porcja z linii Amerykańskiej – idealna na szybki odbiór osobisty.'
-                },
-                {
-                    category: 'amerykanska',
-                    categoryLabel: 'AMERYKAŃSKA',
-                    name: 'ŚREDNIA',
-                    price: '29 ZŁ',
-                    badge: 'Popularne',
-                    desc: 'Średnia porcja w stylu Amerykańskim z pełnym zestawem składników.'
-                },
-                {
-                    category: 'amerykanska',
-                    categoryLabel: 'AMERYKAŃSKA',
-                    name: 'MEGA',
-                    price: '35 ZŁ',
-                    badge: '',
-                    desc: 'Duża porcja z linii Amerykańskiej dla wymagających większego apetytu.'
-                },
-                {
-                    category: 'amerykanska',
-                    categoryLabel: 'AMERYKAŃSKA',
-                    name: 'SPECIAL PRO Z FRYTKAMI',
-                    price: '40 ZŁ',
-                    badge: 'Special Pro',
-                    desc: 'Najbardziej rozbudowana wersja Amerykańska wzbogacona o frytki.'
-                },
+                { category: 'amerykanska', categoryLabel: 'AMERYKAŃSKA', name: 'MAŁA', price: '23 ZŁ', badge: '', desc: 'Mniejsza porcja z linii Amerykańskiej – idealna na szybki odbiór osobisty.' },
+                { category: 'amerykanska', categoryLabel: 'AMERYKAŃSKA', name: 'ŚREDNIA', price: '29 ZŁ', badge: 'Popularne', desc: 'Średnia porcja w stylu Amerykańskim z pełnym zestawem składników.' },
+                { category: 'amerykanska', categoryLabel: 'AMERYKAŃSKA', name: 'MEGA', price: '35 ZŁ', badge: '', desc: 'Duża porcja z linii Amerykańskiej dla wymagających większego apetytu.' },
+                { category: 'amerykanska', categoryLabel: 'AMERYKAŃSKA', name: 'SPECIAL PRO Z FRYTKAMI', price: '40 ZŁ', badge: 'Special Pro', desc: 'Najbardziej rozbudowana wersja Amerykańska wzbogacona o frytki.' },
 
-                // 3. CHILLI CHEESE (MEXICAN) (4 pozycje)
-                {
-                    category: 'chilli-cheese',
-                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
-                    name: 'CHILLI CHEESE MAŁY',
-                    price: '22 ZŁ',
-                    badge: 'Mexican',
-                    desc: 'Mniejszy wariant Chilli Cheese (Mexican) z wyrazistym charakterem.'
-                },
-                {
-                    category: 'chilli-cheese',
-                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
-                    name: 'CHILLI CHEESE ŚREDNI',
-                    price: '28 ZŁ',
-                    badge: 'Mexican',
-                    desc: 'Średnia porcja Chilli Cheese (Mexican) z dodatkami i sosem.'
-                },
-                {
-                    category: 'chilli-cheese',
-                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
-                    name: 'CHILLI CHEESE MEGA',
-                    price: '35 ZŁ',
-                    badge: 'Mexican',
-                    desc: 'Duża porcja Chilli Cheese (Mexican) z obfitą zawartością.'
-                },
-                {
-                    category: 'chilli-cheese',
-                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
-                    name: 'CHILLI CHEESE SPECIAL',
-                    price: '40 ZŁ',
-                    badge: 'Special',
-                    desc: 'Specjalna, maksymalna odsłona Chilli Cheese (Mexican) z karty.'
-                },
+                { category: 'chilli-cheese', categoryLabel: 'CHILLI CHEESE (MEXICAN)', name: 'CHILLI CHEESE MAŁY', price: '22 ZŁ', badge: 'Mexican', desc: 'Mniejszy wariant Chilli Cheese (Mexican) z wyrazistym charakterem.' },
+                { category: 'chilli-cheese', categoryLabel: 'CHILLI CHEESE (MEXICAN)', name: 'CHILLI CHEESE ŚREDNI', price: '28 ZŁ', badge: 'Mexican', desc: 'Średnia porcja Chilli Cheese (Mexican) z dodatkami i sosem.' },
+                { category: 'chilli-cheese', categoryLabel: 'CHILLI CHEESE (MEXICAN)', name: 'CHILLI CHEESE MEGA', price: '35 ZŁ', badge: 'Mexican', desc: 'Duża porcja Chilli Cheese (Mexican) z obfitą zawartością.' },
+                { category: 'chilli-cheese', categoryLabel: 'CHILLI CHEESE (MEXICAN)', name: 'CHILLI CHEESE SPECIAL', price: '40 ZŁ', badge: 'Special', desc: 'Specjalna, maksymalna odsłona Chilli Cheese (Mexican) z karty.' },
 
-                // 4. TORTILLA / PITA SOS SEROWE (4 pozycje)
-                {
-                    category: 'serowe',
-                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
-                    name: 'MAŁA',
-                    price: '20 ZŁ',
-                    badge: 'Sos serowy',
-                    desc: 'Mała tortilla lub pita z sosem serowym oraz świeżymi składnikami.'
-                },
-                {
-                    category: 'serowe',
-                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
-                    name: 'XL',
-                    price: '26 ZŁ',
-                    badge: 'Sos serowy',
-                    desc: 'Powiększony wariant XL w tortilli lub picie z sosem serowym.'
-                },
-                {
-                    category: 'serowe',
-                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
-                    name: 'MEGA',
-                    price: '32 ZŁ',
-                    badge: 'Sos serowy',
-                    desc: 'Duża porcja MEGA w tortilli lub picie z wyrazistym sosem serowym.'
-                },
-                {
-                    category: 'serowe',
-                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
-                    name: 'SPECIAL SEROWE',
-                    price: '38 ZŁ',
-                    badge: 'Special',
-                    desc: 'Specjalny wariant serowy w tortilli lub picie z pełnym zestawem dodatków.'
-                },
+                { category: 'serowe', categoryLabel: 'TORTILLA / PITA SOS SEROWE', name: 'MAŁA', price: '20 ZŁ', badge: 'Sos serowy', desc: 'Mała tortilla lub pita z sosem serowym oraz świeżymi składnikami.' },
+                { category: 'serowe', categoryLabel: 'TORTILLA / PITA SOS SEROWE', name: 'XL', price: '26 ZŁ', badge: 'Sos serowy', desc: 'Powiększony wariant XL w tortilli lub picie z sosem serowym.' },
+                { category: 'serowe', categoryLabel: 'TORTILLA / PITA SOS SEROWE', name: 'MEGA', price: '32 ZŁ', badge: 'Sos serowy', desc: 'Duża porcja MEGA w tortilli lub picie z wyrazistym sosem serowym.' },
+                { category: 'serowe', categoryLabel: 'TORTILLA / PITA SOS SEROWE', name: 'SPECIAL SEROWE', price: '38 ZŁ', badge: 'Special', desc: 'Specjalny wariant serowy w tortilli lub picie z pełnym zestawem dodatków.' },
 
-                // 5. DANIE OBIADOWE (3 pozycje)
-                {
-                    category: 'obiadowe',
-                    categoryLabel: 'DANIE OBIADOWE',
-                    name: 'TALERZ MAŁY',
-                    price: '28 ZŁ',
-                    badge: 'Na talerzu',
-                    desc: 'Danie obiadowe na małym talerzu z mięsem, frytkami, surówkami i sosem.'
-                },
-                {
-                    category: 'obiadowe',
-                    categoryLabel: 'DANIE OBIADOWE',
-                    name: 'TALERZ ŚREDNI',
-                    price: '35 ZŁ',
-                    badge: 'Na talerzu',
-                    desc: 'Danie obiadowe na średnim talerzu z obfitą porcją składników i dodatków.'
-                },
-                {
-                    category: 'obiadowe',
-                    categoryLabel: 'DANIE OBIADOWE',
-                    name: 'SMAK KEBAB SPECIAL',
-                    price: '40 ZŁ',
-                    badge: 'Special',
-                    desc: 'Firmowe danie obiadowe Smak Kebab Special podawane na talerzu.'
-                },
+                { category: 'obiadowe', categoryLabel: 'DANIE OBIADOWE', name: 'TALERZ MAŁY', price: '28 ZŁ', badge: 'Na talerzu', desc: 'Danie obiadowe na małym talerzu z mięsem, frytkami, surówkami i sosem.' },
+                { category: 'obiadowe', categoryLabel: 'DANIE OBIADOWE', name: 'TALERZ ŚREDNI', price: '35 ZŁ', badge: 'Na talerzu', desc: 'Danie obiadowe na średnim talerzu z obfitą porcją składników i dodatków.' },
+                { category: 'obiadowe', categoryLabel: 'DANIE OBIADOWE', name: 'SMAK KEBAB SPECIAL', price: '40 ZŁ', badge: 'Special', desc: 'Firmowe danie obiadowe Smak Kebab Special podawane na talerzu.' },
 
-                // 6. NA GRUBYM (5 pozycji)
-                {
-                    category: 'na-grubym',
-                    categoryLabel: 'NA GRUBYM',
-                    name: 'GRUBY M',
-                    price: '25 ZŁ',
-                    badge: 'Na grubym',
-                    desc: 'Wariant na grubym cieście/pieczywie w rozmiarze M z pełnym nadzieniem.'
-                },
-                {
-                    category: 'na-grubym',
-                    categoryLabel: 'NA GRUBYM',
-                    name: 'GRUBY XL',
-                    price: '30 ZŁ',
-                    badge: 'Na grubym',
-                    desc: 'Większy wariant na grubym w rozmiarze XL z mięsem, warzywami i sosem.'
-                },
-                {
-                    category: 'na-grubym',
-                    categoryLabel: 'NA GRUBYM',
-                    name: 'GRUBY MEGA',
-                    price: '35 ZŁ',
-                    badge: 'Na grubym',
-                    desc: 'Duża porcja na grubym w rozmiarze MEGA dla większego głodu.'
-                },
-                {
-                    category: 'na-grubym',
-                    categoryLabel: 'NA GRUBYM',
-                    name: 'GRUBY AMERYKAŃSKI',
-                    price: '30 ZŁ',
-                    badge: 'Amerykański',
-                    desc: 'Połączenie wariantu na grubym z kompozycją w stylu amerykańskim.'
-                },
-                {
-                    category: 'na-grubym',
-                    categoryLabel: 'NA GRUBYM',
-                    name: 'GRUBY AMERYKAŃSKI (MEGA)',
-                    price: '40 ZŁ',
-                    badge: 'Mega',
-                    desc: 'Największa odsłona wariantu Gruby Amerykański w rozmiarze MEGA.'
-                },
+                { category: 'na-grubym', categoryLabel: 'NA GRUBYM', name: 'GRUBY M', price: '25 ZŁ', badge: 'Na grubym', desc: 'Wariant na grubym cieście/pieczywie w rozmiarze M z pełnym nadzieniem.' },
+                { category: 'na-grubym', categoryLabel: 'NA GRUBYM', name: 'GRUBY XL', price: '30 ZŁ', badge: 'Na grubym', desc: 'Większy wariant na grubym w rozmiarze XL z mięsem, warzywami i sosem.' },
+                { category: 'na-grubym', categoryLabel: 'NA GRUBYM', name: 'GRUBY MEGA', price: '35 ZŁ', badge: 'Na grubym', desc: 'Duża porcja na grubym w rozmiarze MEGA dla większego głodu.' },
+                { category: 'na-grubym', categoryLabel: 'NA GRUBYM', name: 'GRUBY AMERYKAŃSKI', price: '30 ZŁ', badge: 'Amerykański', desc: 'Połączenie wariantu na grubym z kompozycją w stylu amerykańskim.' },
+                { category: 'na-grubym', categoryLabel: 'NA GRUBYM', name: 'GRUBY AMERYKAŃSKI (MEGA)', price: '40 ZŁ', badge: 'Mega', desc: 'Największa odsłona wariantu Gruby Amerykański w rozmiarze MEGA.' },
 
-                // 7. KEBAB BOX (3 pozycje)
-                {
-                    category: 'box',
-                    categoryLabel: 'KEBAB BOX',
-                    name: 'KEBAB BOX MAŁY',
-                    price: '23 ZŁ',
-                    badge: 'Box',
-                    desc: 'Poręczny Kebab Box w małym rozmiarze – wygodny na odbiór osobisty.'
-                },
-                {
-                    category: 'box',
-                    categoryLabel: 'KEBAB BOX',
-                    name: 'KEBAB BOX ŚREDNI',
-                    price: '28 ZŁ',
-                    badge: 'Box',
-                    desc: 'Średni Kebab Box z mięsem, dodatkami i sosem w praktycznym opakowaniu.'
-                },
-                {
-                    category: 'box',
-                    categoryLabel: 'KEBAB BOX',
-                    name: 'KEBAB BOX MEGA',
-                    price: '35 ZŁ',
-                    badge: 'Box Mega',
-                    desc: 'Duży Kebab Box MEGA – solidna porcja na wynos prosto z lokalu.'
-                }
+                { category: 'box', categoryLabel: 'KEBAB BOX', name: 'KEBAB BOX MAŁY', price: '23 ZŁ', badge: 'Box', desc: 'Poręczny Kebab Box w małym rozmiarze – wygodny na odbiór osobisty.' },
+                { category: 'box', categoryLabel: 'KEBAB BOX', name: 'KEBAB BOX ŚREDNI', price: '28 ZŁ', badge: 'Box', desc: 'Średni Kebab Box z mięsem, dodatkami i sosem w praktycznym opakowaniu.' },
+                { category: 'box', categoryLabel: 'KEBAB BOX', name: 'KEBAB BOX MEGA', price: '35 ZŁ', badge: 'Box Mega', desc: 'Duży Kebab Box MEGA – solidna porcja na wynos prosto z lokalu.' }
             ];
 
             const menuGrid = document.getElementById('menu-grid');
             const menuTabsContainer = document.getElementById('menu-tabs');
+            const tabsArrowLeft = document.getElementById('tabs-arrow-left');
+            const tabsArrowRight = document.getElementById('tabs-arrow-right');
             const menuSearch = document.getElementById('menu-search');
             const menuTotalCount = document.getElementById('menu-total-count');
 
@@ -841,7 +629,84 @@
                 menuTotalCount.textContent = String(menuItems.length);
             }
 
-            // Renderowanie kart menu na podstawie aktywnej kategorii oraz frazy wyszukiwania
+            // Przesuwanie górnego paska kategorii (< oraz >)
+            if (menuTabsContainer) {
+                const scrollStep = 220;
+
+                if (tabsArrowLeft) {
+                    tabsArrowLeft.addEventListener('click', () => {
+                        menuTabsContainer.scrollBy({ left: -scrollStep, behavior: 'smooth' });
+                    });
+                }
+
+                if (tabsArrowRight) {
+                    tabsArrowRight.addEventListener('click', () => {
+                        menuTabsContainer.scrollBy({ left: scrollStep, behavior: 'smooth' });
+                    });
+                }
+
+                // Przeciąganie myszą po górnym pasku kategorii (drag-to-scroll)
+                let isDragging = false;
+                let dragMoved = false;
+                let startX = 0;
+                let startScrollLeft = 0;
+
+                menuTabsContainer.addEventListener('mousedown', (e) => {
+                    isDragging = true;
+                    dragMoved = false;
+                    menuTabsContainer.classList.add('cursor-grabbing');
+                    menuTabsContainer.classList.remove('cursor-grab', 'scroll-smooth');
+                    startX = e.pageX - menuTabsContainer.offsetLeft;
+                    startScrollLeft = menuTabsContainer.scrollLeft;
+                });
+
+                window.addEventListener('mouseup', () => {
+                    if (!isDragging) return;
+                    isDragging = false;
+                    menuTabsContainer.classList.remove('cursor-grabbing');
+                    menuTabsContainer.classList.add('cursor-grab', 'scroll-smooth');
+                    if (dragMoved) {
+                        setTimeout(() => { dragMoved = false; }, 0);
+                    }
+                });
+
+                menuTabsContainer.addEventListener('mousemove', (e) => {
+                    if (!isDragging) return;
+                    e.preventDefault();
+                    const x = e.pageX - menuTabsContainer.offsetLeft;
+                    const walk = (x - startX) * 1.4;
+                    if (Math.abs(walk) > 4) {
+                        dragMoved = true;
+                    }
+                    menuTabsContainer.scrollLeft = startScrollLeft - walk;
+                });
+
+                menuTabsContainer.addEventListener('click', (event) => {
+                    if (dragMoved) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                        return;
+                    }
+
+                    const clickedTab = event.target.closest('.menu-tab');
+                    if (!clickedTab) return;
+
+                    const allTabs = menuTabsContainer.querySelectorAll('.menu-tab');
+                    allTabs.forEach(tab => {
+                        tab.classList.remove('bg-brand-orange', 'text-white');
+                        tab.classList.add('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
+                    });
+
+                    clickedTab.classList.remove('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
+                    clickedTab.classList.add('bg-brand-orange', 'text-white');
+
+                    clickedTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+                    currentCategory = clickedTab.getAttribute('data-category') || 'all';
+                    renderMenu();
+                });
+            }
+
             function renderMenu() {
                 if (!menuGrid) return;
                 menuGrid.innerHTML = '';
@@ -900,10 +765,8 @@
                 });
             }
 
-            // Początkowe renderowanie wszystkich 28 pozycji
             renderMenu();
 
-            // Wyszukiwanie na żywo
             if (menuSearch) {
                 menuSearch.addEventListener('input', (event) => {
                     currentSearchQuery = event.target.value;
@@ -911,27 +774,7 @@
                 });
             }
 
-            // Filtrowanie po kategoriach poprzez delegację zdarzeń
-            if (menuTabsContainer) {
-                menuTabsContainer.addEventListener('click', (event) => {
-                    const clickedTab = event.target.closest('.menu-tab');
-                    if (!clickedTab) return;
-
-                    const allTabs = menuTabsContainer.querySelectorAll('.menu-tab');
-                    allTabs.forEach(tab => {
-                        tab.classList.remove('bg-brand-orange', 'text-white');
-                        tab.classList.add('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
-                    });
-
-                    clickedTab.classList.remove('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
-                    clickedTab.classList.add('bg-brand-orange', 'text-white');
-
-                    currentCategory = clickedTab.getAttribute('data-category') || 'all';
-                    renderMenu();
-                });
-            }
-
-            // Obsługa podglądu zdjęć (Lightbox)
+            // Lightbox dla zdjęć z lokalu
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
             const lightboxCaption = document.getElementById('lightbox-caption');
