@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smak Kebab Kolno – Menu, Kontakt i Odbiór Osobisty | Plac Wolności 26</title>
+    <meta name="description" content="Smak Kebab Kolno – Plac Wolności 26, 18-500 Kolno. Zadzwoń pod 739 576 172, zamów telefonicznie i odbierz osobiście. Pełne menu, zdjęcia z lokalu i mapa dojazdu.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Oswald (nagłówki street-food) + Inter (czytelna treść) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f0f11',
+                            card: '#18181c',
+                            border: '#27272e',
+                            orange: '#f97316',
+                            fire: '#ea580c',
+                            gold: '#fbbf24',
+                            red: '#dc2626'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Tło sekcji hero oraz subtelne efekty świetlne */
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(15, 15, 17, 0.8), rgba(15, 15, 17, 0.96)),
+                              url('https://images.unsplash.com/photo-1633321702518-7feccafb94d5?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-glow {
+            text-shadow: 0 0 25px rgba(249, 115, 22, 0.45);
+        }
+        /* Ukrycie paska przewijania dla zakładek kategorii na urządzeniach mobilnych */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-gray-100 font-sans antialiased selection:bg-brand-orange selection:text-white pb-20 md:pb-0">
+
+    <!-- ===================================================================== -->
+    <!-- GÓRNY PASEK Z WIELKIM NUMEREM TELEFONU                                -->
+    <!-- ===================================================================== -->
+    <div class="bg-gradient-to-r from-brand-red via-brand-fire to-brand-orange text-white py-2.5 px-4 shadow-lg relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+            <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase tracking-wider">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-green-400 animate-pulse"></span>
+                <span>Zamówienia telefoniczne • Wyłącznie odbiór osobisty • Plac Wolności 26, Kolno</span>
+            </div>
+            <a href="tel:+48739576172" class="flex items-center gap-2 font-display text-2xl sm:text-3xl font-bold tracking-wide hover:scale-105 transition-transform">
+                <i class="fa-solid fa-phone-volume animate-bounce text-brand-gold"></i>
+                <span>739 576 172</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- NAWIGACJA (Header)                                                    -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo lokalu -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brand-orange to-brand-red flex items-center justify-center text-white text-xl shadow-md group-hover:rotate-6 transition-transform">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <div>
+                        <span class="font-display text-xl sm:text-2xl font-bold tracking-wider text-white block leading-none">
+                            SMAK KEBAB
+                        </span>
+                        <span class="text-xs font-bold tracking-[0.25em] text-brand-orange uppercase">
+                            KOLNO
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Linki nawigacji (Desktop) -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                    <a href="#menu" class="hover:text-brand-orange transition-colors">Menu</a>
+                    <a href="#jak-zamowic" class="hover:text-brand-orange transition-colors">Jak zamówić?</a>
+                    <a href="#galeria" class="hover:text-brand-orange transition-colors">Zdjęcia z lokalu</a>
+                    <a href="#dojazd" class="hover:text-brand-orange transition-colors">Jak dojechać</a>
+                </nav>
+
+                <!-- Przycisk połączenia oraz przycisk menu mobilnego -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:+48739576172" class="hidden sm:inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-fire text-white font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-brand-orange/20 transition-all">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>739 576 172</span>
+                    </a>
+                    <button type="button" id="mobile-menu-btn" aria-label="Otwórz menu" class="md:hidden p-2.5 rounded-xl bg-brand-card border border-brand-border text-gray-200 hover:text-brand-orange">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rozwijane menu mobilne -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-brand-border px-4 pt-2 pb-5 space-y-2">
+            <a href="#menu" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">🔥 Karta Menu</a>
+            <a href="#jak-zamowic" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📞 Jak zamówić (Odbiór osobisty)</a>
+            <a href="#galeria" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📸 Zdjęcia z lokalu</a>
+            <a href="#dojazd" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-brand-dark font-semibold">📍 Jak dojechać (Mapa)</a>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- SEKCJA HERO: WIELKI NUMER TELEFONU + ODBIÓR OSOBISTY                   -->
+    <!-- ===================================================================== -->
+    <section class="hero-bg relative py-14 sm:py-24 px-4 border-b border-brand-border">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 bg-brand-card/90 border border-brand-border px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-brand-gold mb-6">
+                <i class="fa-solid fa-location-dot text-brand-orange"></i>
+                <span>Plac Wolności 26, 18-500 Kolno • Czynne codziennie 10:00 – 00:00</span>
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white mb-4">
+                Smak Kebab <span class="text-brand-orange text-glow">Kolno</span>
+            </h1>
+
+            <p class="text-gray-300 text-base sm:text-xl max-w-2xl mx-auto mb-8">
+                Świeże porcje przygotowywane na bieżąco. Zadzwoń, złóż zamówienie telefonicznie i odbierz osobiście na miejscu — <strong class="text-white">brak dowozu</strong>.
+            </p>
+
+            <!-- Ogromny numer telefonu na środku sekcji hero -->
+            <div class="bg-brand-card/95 border-2 border-brand-orange/70 rounded-3xl p-6 sm:p-8 max-w-xl mx-auto shadow-2xl shadow-brand-orange/15 mb-8">
+                <p class="text-xs sm:text-sm uppercase tracking-widest text-brand-orange font-bold mb-2">
+                    Zadzwoń i zamów na odbiór osobisty
+                </p>
+                <a href="tel:+48739576172" class="font-display text-5xl sm:text-7xl font-bold text-white hover:text-brand-gold transition-colors tracking-wider block my-1">
+                    739 576 172
+                </a>
+                <p class="text-xs sm:text-sm text-gray-400 mt-2">
+                    Kliknij numer, aby połączyć • Odbiór: Plac Wolności 26, Kolno
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="#menu" class="bg-brand-orange hover:bg-brand-fire text-white font-bold px-7 py-3.5 rounded-2xl shadow-lg transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Zobacz pełne menu</span>
+                </a>
+                <a href="#jak-zamowic" class="bg-brand-card hover:bg-zinc-800 border border-brand-border text-white font-bold px-7 py-3.5 rounded-2xl transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-bag-shopping text-brand-orange"></i>
+                    <span>Jak zamówić? (Odbiór osobisty)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PORADNIK ZAMAWIANIA: ZADZWOŃ -> ODBIERZ (BRAK DOWOZU)                -->
+    <!-- ===================================================================== -->
+    <section id="jak-zamowic" class="py-16 sm:py-24 px-4 bg-brand-card/40 border-b border-brand-border">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-orange font-bold text-sm uppercase tracking-widest">Proste zasady</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+                    Jak zamówić? Zadzwoń i odbierz!
+                </h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Nie realizujemy dowozów. Zamówienia przyjmujemy wyłącznie telefonicznie z odbiorem osobistym w lokalu w Kolnie.
+                </p>
+            </div>
+
+            <!-- Wyraźny baner informacyjny o braku dowozu -->
+            <div class="bg-brand-red/15 border border-brand-red/50 rounded-2xl p-4 sm:p-5 mb-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5 text-center sm:text-left">
+                    <div class="w-11 h-11 rounded-xl bg-brand-red/25 text-red-400 flex items-center justify-center shrink-0 text-xl">
+                        <i class="fa-solid fa-ban"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white text-base">UWAGA: Lokal nie prowadzi dowozu na adres</p>
+                        <p class="text-sm text-gray-300">Każde zamówienie odbierasz osobiście pod adresem: <strong class="text-white">Plac Wolności 26, 18-500 Kolno</strong>.</p>
+                    </div>
+                </div>
+                <a href="tel:+48739576172" class="bg-brand-orange hover:bg-brand-fire text-white font-bold px-5 py-2.5 rounded-xl text-sm whitespace-nowrap transition-colors">
+                    <i class="fa-solid fa-phone mr-1.5"></i> Zadzwoń: 739 576 172
+                </a>
+            </div>
+
+            <!-- 3 kroki zamówienia -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Krok 1 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
+                        1
+                    </div>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Wybierz danie i zadzwoń</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Przejrzyj menu poniżej, wybierz interesujące pozycje oraz rozmiar i zadzwoń pod numer <a href="tel:+48739576172" class="text-brand-gold font-bold hover:underline">739 576 172</a>.
+                    </p>
+                </div>
+
+                <!-- Krok 2 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
+                        2
+                    </div>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Przygotujemy na świeżo</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Podczas rozmowy telefonicznej podamy orientacyjny czas przygotowania Twojego zamówienia na odbiór osobisty.
+                    </p>
+                </div>
+
+                <!-- Krok 3 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-7 relative">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange text-white font-display text-2xl font-bold flex items-center justify-center mb-5 shadow-lg shadow-brand-orange/20">
+                        3
+                    </div>
+                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-2">Odbierz osobiście w Kolnie</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Podjedź lub podejdź na <strong class="text-white">Plac Wolności 26, 18-500 Kolno</strong> (czynne 10:00 – 00:00) i odbierz swoje ciepłe zamówienie.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEKCJA MENU: 28 POZYCJI W 7 KATEGORIACH + FILTRY + WYSZUKIWARKA       -->
+    <!-- ===================================================================== -->
+    <section id="menu" class="py-16 sm:py-24 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+                <div>
+                    <span class="text-brand-orange font-bold text-sm uppercase tracking-widest">Aktualna karta</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+                        Menu Smak Kebab Kolno
+                    </h2>
+                    <p class="text-gray-400 text-sm mt-2">
+                        Łącznie <span id="menu-total-count" class="text-white font-bold">28</span> pozycji w 7 kategoriach • Odbiór osobisty
+                    </p>
+                </div>
+
+                <!-- Wyszukiwarka na żywo -->
+                <div class="w-full md:w-80 relative">
+                    <i class="fa-solid fa-magnifying-glass text-gray-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="menu-search" placeholder="Szukaj w menu (np. box, pita, mega, 28)..."
+                           aria-label="Szukaj pozycji w menu"
+                           class="w-full bg-brand-card border border-brand-border focus:border-brand-orange focus:outline-none text-white placeholder-gray-400 rounded-2xl pl-11 pr-4 py-3 text-sm transition-colors">
+                </div>
+            </div>
+
+            <!-- Zakładki 7 kategorii -->
+            <div id="menu-tabs" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-3 mb-8">
+                <button type="button" data-category="all" class="menu-tab shrink-0 bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Wszystkie (28)
+                </button>
+                <button type="button" data-category="tortilla-pita" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Tortilla / Pita
+                </button>
+                <button type="button" data-category="amerykanska" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Amerykańska
+                </button>
+                <button type="button" data-category="chilli-cheese" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Chilli Cheese (Mexican)
+                </button>
+                <button type="button" data-category="serowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Tortilla / Pita Sos Serowe
+                </button>
+                <button type="button" data-category="obiadowe" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Danie Obiadowe
+                </button>
+                <button type="button" data-category="na-grubym" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Na Grubym
+                </button>
+                <button type="button" data-category="box" class="menu-tab shrink-0 bg-brand-card border border-brand-border text-gray-300 hover:text-white font-bold text-sm px-4 py-2.5 rounded-xl transition-all cursor-pointer">
+                    Kebab Box
+                </button>
+            </div>
+
+            <!-- Siatka pozycji menu (wypełniana dynamicznie przez JS) -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEKCJA GALERIA: ZDJĘCIA Z LOKALU (Lightbox + Instrukcja)             -->
+    <!-- ===================================================================== -->
+    <section id="galeria" class="py-16 sm:py-24 px-4 bg-brand-card/40 border-t border-b border-brand-border">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-brand-orange font-bold text-sm uppercase tracking-widest mb-1">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>Zdjęcia z lokalu</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white">
+                        Zdjęcia z lokalu
+                    </h2>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Smak+Kebab+Plac+Wolno%C5%9Bci+26+Kolno" target="_blank" rel="noopener noreferrer" aria-label="Zdjęcia z lokalu — otwórz w mapie" class="inline-flex items-center gap-2 bg-brand-card hover:bg-zinc-800 border border-brand-border text-gray-200 px-5 py-3 rounded-xl text-sm font-semibold transition-colors self-start md:self-auto">
+                    <i class="fa-solid fa-images text-brand-orange"></i>
+                    <span>Zdjęcia z lokalu</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-400"></i>
+                </a>
+            </div>
+
+            <!--
+                INSTRUKCJA PODMIANY ZDJĘĆ NA WŁASNE ZDJĘCIA Z LOKALU:
+                1. Przygotuj wybrane zdjęcia z lokalu (np. lokal-1.jpg, lokal-2.jpg...)
+                   lub skopiuj bezpośredni adres URL obrazu.
+                2. Podmień wartość atrybutu src="..." w poniższych kartach galerii na własne pliki lub linki.
+                3. Atrybut onerror automatycznie wyświetli czytelny obraz zastępczy z serwisu placehold.co, gdy link będzie niedostępny.
+            -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Zdjęcie 1 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Tortilla / Pita na ciepło (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Tortilla / Pita Smak Kebab Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Tortilla+%2F+Pita'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Tortilla / Pita
+                        </span>
+                        <p class="text-white font-bold text-base">Tortilla / Pita na ciepło</p>
+                    </div>
+                </div>
+
+                <!-- Zdjęcie 2 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Kompozycja w stylu Amerykańskim (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Kebab Amerykańska Smak Kebab Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Amerykanska'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Amerykańska
+                        </span>
+                        <p class="text-white font-bold text-base">Kompozycja w stylu Amerykańskim</p>
+                    </div>
+                </div>
+
+                <!-- Zdjęcie 3 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Ostra nuta Chilli Cheese (Mexican) (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Chilli Cheese Mexican Smak Kebab Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Chilli+Cheese'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Chilli Cheese
+                        </span>
+                        <p class="text-white font-bold text-base">Ostra nuta Chilli Cheese (Mexican)</p>
+                    </div>
+                </div>
+
+                <!-- Zdjęcie 4 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Danie Obiadowe na talerzu (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Danie Obiadowe Smak Kebab Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Danie+Obiadowe'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Danie Obiadowe
+                        </span>
+                        <p class="text-white font-bold text-base">Danie Obiadowe na talerzu</p>
+                    </div>
+                </div>
+
+                <!-- Zdjęcie 5 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Wygodny Kebab Box na odbiór osobisty (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Kebab Box Smak Kebab Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Kebab+Box'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Kebab Box
+                        </span>
+                        <p class="text-white font-bold text-base">Wygodny Kebab Box</p>
+                    </div>
+                </div>
+
+                <!-- Zdjęcie 6 -->
+                <div class="gallery-card group relative rounded-2xl overflow-hidden bg-brand-card border border-brand-border cursor-pointer aspect-[4/3]" data-caption="Zdjęcia z lokalu — Plac Wolności 26, 18-500 Kolno (Smak Kebab Kolno)">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80"
+                         alt="Zdjęcia z lokalu - Plac Wolności 26 Kolno"
+                         onerror="this.src='https://placehold.co/800x600/18181c/f97316?text=Zdjecia+z+lokalu+%E2%80%94+Kolno'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-5">
+                        <span class="inline-flex items-center gap-1.5 text-xs text-brand-gold font-semibold mb-1">
+                            <i class="fa-solid fa-camera"></i> Zdjęcia z lokalu • Lokalizacja
+                        </span>
+                        <p class="text-white font-bold text-base">Plac Wolności 26, Kolno</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEKCJA: JAK DOJECHAĆ (Mini mapka Google Maps + Dane kontaktowe)     -->
+    <!-- ===================================================================== -->
+    <section id="dojazd" class="py-16 sm:py-24 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-orange font-bold text-sm uppercase tracking-widest">Lokalizacja</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+                    Jak dojechać?
+                </h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Odbiór osobisty w lokalu przy Placu Wolności 26 w Kolnie. Skorzystaj z mini mapki lub uruchom nawigację.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Lewa kolumna: Adres, telefon, godziny otwarcia i trasa -->
+                <div class="lg:col-span-5 bg-brand-card border border-brand-border rounded-3xl p-7 sm:p-8 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold uppercase text-white mb-1">Smak Kebab Kolno</h3>
+                            <p class="text-sm text-brand-orange font-semibold">Odbiór osobisty • Brak dowozu</p>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-gray-400 font-bold">Adres</p>
+                                <p class="text-white font-semibold text-base mt-0.5">Plac Wolności 26</p>
+                                <p class="text-gray-300 text-sm">18-500 Kolno</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-gray-400 font-bold">Telefon</p>
+                                <a href="tel:+48739576172" class="font-display text-2xl font-bold text-brand-gold hover:underline block mt-0.5">
+                                    739 576 172
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div class="w-full">
+                                <p class="text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Godziny otwarcia</p>
+                                <ul class="text-sm space-y-1.5 text-gray-300">
+                                    <li class="flex justify-between border-b border-brand-border/60 pb-1">
+                                        <span>Poniedziałek – Niedziela:</span>
+                                        <span class="font-semibold text-white">10:00 – 00:00</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-brand-border">
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Plac+Wolno%C5%9Bci+26,+18-500+Kolno" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2.5 bg-brand-orange hover:bg-brand-fire text-white font-bold py-4 px-6 rounded-2xl shadow-lg transition-all">
+                            <i class="fa-solid fa-diamond-turn-right text-lg"></i>
+                            <span>Uruchom nawigację do lokalu</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Prawa kolumna: Osadzona mini mapka -->
+                <div class="lg:col-span-7 bg-brand-card border border-brand-border rounded-3xl overflow-hidden shadow-xl min-h-[360px] sm:min-h-[440px] relative">
+                    <iframe
+                        title="Mini mapa dojazdu – Smak Kebab Kolno, Plac Wolności 26"
+                        src="https://maps.google.com/maps?q=Plac%20Wolno%C5%9Bci%2026%2C%2018-500%20Kolno&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                        class="w-full h-full min-h-[360px] sm:min-h-[440px] border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="absolute top-3 left-3 bg-brand-dark/95 backdrop-blur-md border border-brand-border rounded-2xl p-3.5 shadow-lg max-w-[250px]">
+                        <p class="font-display font-bold text-white text-base leading-tight">Smak Kebab Kolno</p>
+                        <p class="text-xs text-gray-300 mt-1">Plac Wolności 26, 18-500 Kolno</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Plac+Wolno%C5%9Bci+26,+18-500+Kolno" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-brand-orange hover:underline mt-2">
+                            <span>Wyświetl na mapie</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- CZYSTA STOPKA (Footer)                                                -->
+    <!-- ===================================================================== -->
+    <footer class="bg-brand-card border-t border-brand-border py-10 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5">
+                    <span class="w-8 h-8 rounded-lg bg-brand-orange text-white flex items-center justify-center text-sm">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </span>
+                    <span class="font-display text-xl font-bold tracking-wider text-white">SMAK KEBAB KOLNO</span>
+                </div>
+                <p class="text-xs text-gray-400 mt-2">
+                    Plac Wolności 26, 18-500 Kolno • Godziny: 10:00 – 00:00 • Tel.: <a href="tel:+48739576172" class="text-brand-gold font-semibold hover:underline">739 576 172</a> • Wyłącznie odbiór osobisty
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold text-gray-300">
+                <a href="#menu" class="hover:text-brand-orange transition-colors">Menu</a>
+                <a href="#jak-zamowic" class="hover:text-brand-orange transition-colors">Jak zamówić?</a>
+                <a href="#galeria" class="hover:text-brand-orange transition-colors">Zdjęcia z lokalu</a>
+                <a href="#dojazd" class="hover:text-brand-orange transition-colors">Dojazd</a>
+            </div>
+
+            <p class="text-xs text-gray-500">
+                &copy; 2026 Smak Kebab Kolno.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- PRZYKLEJONY PRZYCISK MOBILNY NA DOLE EKRANU                           -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-brand-dark/95 backdrop-blur-md border-t border-brand-border p-3">
+        <a href="tel:+48739576172" class="w-full flex items-center justify-center gap-2.5 bg-gradient-to-r from-brand-orange to-brand-red text-white font-display text-xl font-bold py-3 rounded-xl shadow-lg">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>ZADZWOŃ: 739 576 172</span>
+        </a>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- LIGHTBOX PODGLĄDU ZDJĘĆ Z LOKALU                                      -->
+    <!-- ===================================================================== -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Zdjęcia z lokalu — podgląd" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="relative max-w-4xl w-full bg-brand-card border border-brand-border rounded-3xl overflow-hidden shadow-2xl">
+            <button type="button" id="lightbox-close" aria-label="Zamknij podgląd — Zdjęcia z lokalu" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-black/70 hover:bg-brand-orange text-white flex items-center justify-center text-lg transition-colors cursor-pointer z-10">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="Zdjęcia z lokalu — powiększenie" class="w-full max-h-[75vh] object-contain bg-black">
+            <div class="p-4 text-center border-t border-brand-border">
+                <p id="lightbox-caption" class="text-white font-semibold text-sm sm:text-base"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- SKRYPT OBSŁUGUJĄCY MENU, FILTRY, WYSZUKIWARKĘ, LIGHTBOX I NAWIGACJĘ  -->
+    <!-- ===================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Obsługa rozwijanego menu mobilnego
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                mobileNavLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Dokładne 28 pozycji menu w 7 kategoriach
+            const menuItems = [
+                // 1. TORTILLA / PITA (5 pozycji)
+                {
+                    category: 'tortilla-pita',
+                    categoryLabel: 'TORTILLA / PITA',
+                    name: 'NORMAL',
+                    price: '18 ZŁ',
+                    badge: '',
+                    desc: 'Klasyczny wariant w tortilli lub picie z mięsem, świeżymi dodatkami i wybranym sosem.'
+                },
+                {
+                    category: 'tortilla-pita',
+                    categoryLabel: 'TORTILLA / PITA',
+                    name: 'CLASSIC XL',
+                    price: '23 ZŁ',
+                    badge: 'Popularne',
+                    desc: 'Większa porcja w tortilli lub picie – świetny balans mięsa, warzyw i sosu.'
+                },
+                {
+                    category: 'tortilla-pita',
+                    categoryLabel: 'TORTILLA / PITA',
+                    name: 'CLASSIC MEGA XXL',
+                    price: '29 ZŁ',
+                    badge: '',
+                    desc: 'Bardzo duża porcja w tortilli lub picie dla osób szukających solidnego posiłku.'
+                },
+                {
+                    category: 'tortilla-pita',
+                    categoryLabel: 'TORTILLA / PITA',
+                    name: 'SMAK KEBAB SPECIAL',
+                    price: '35 ZŁ',
+                    badge: 'Special',
+                    desc: 'Rozbudowana wersja firmowa z karty Smak Kebab w tortilli lub picie.'
+                },
+                {
+                    category: 'tortilla-pita',
+                    categoryLabel: 'TORTILLA / PITA',
+                    name: 'NORMAL SAMO MIĘSO',
+                    price: '23 ZŁ',
+                    badge: '',
+                    desc: 'Wariant w tortilli lub picie w wersji samo mięso z wybranym sosem.'
+                },
+
+                // 2. AMERYKAŃSKA (4 pozycje)
+                {
+                    category: 'amerykanska',
+                    categoryLabel: 'AMERYKAŃSKA',
+                    name: 'MAŁA',
+                    price: '23 ZŁ',
+                    badge: '',
+                    desc: 'Mniejsza porcja z linii Amerykańskiej – idealna na szybki odbiór osobisty.'
+                },
+                {
+                    category: 'amerykanska',
+                    categoryLabel: 'AMERYKAŃSKA',
+                    name: 'ŚREDNIA',
+                    price: '29 ZŁ',
+                    badge: 'Popularne',
+                    desc: 'Średnia porcja w stylu Amerykańskim z pełnym zestawem składników.'
+                },
+                {
+                    category: 'amerykanska',
+                    categoryLabel: 'AMERYKAŃSKA',
+                    name: 'MEGA',
+                    price: '35 ZŁ',
+                    badge: '',
+                    desc: 'Duża porcja z linii Amerykańskiej dla wymagających większego apetytu.'
+                },
+                {
+                    category: 'amerykanska',
+                    categoryLabel: 'AMERYKAŃSKA',
+                    name: 'SPECIAL PRO Z FRYTKAMI',
+                    price: '40 ZŁ',
+                    badge: 'Special Pro',
+                    desc: 'Najbardziej rozbudowana wersja Amerykańska wzbogacona o frytki.'
+                },
+
+                // 3. CHILLI CHEESE (MEXICAN) (4 pozycje)
+                {
+                    category: 'chilli-cheese',
+                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
+                    name: 'CHILLI CHEESE MAŁY',
+                    price: '22 ZŁ',
+                    badge: 'Mexican',
+                    desc: 'Mniejszy wariant Chilli Cheese (Mexican) z wyrazistym charakterem.'
+                },
+                {
+                    category: 'chilli-cheese',
+                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
+                    name: 'CHILLI CHEESE ŚREDNI',
+                    price: '28 ZŁ',
+                    badge: 'Mexican',
+                    desc: 'Średnia porcja Chilli Cheese (Mexican) z dodatkami i sosem.'
+                },
+                {
+                    category: 'chilli-cheese',
+                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
+                    name: 'CHILLI CHEESE MEGA',
+                    price: '35 ZŁ',
+                    badge: 'Mexican',
+                    desc: 'Duża porcja Chilli Cheese (Mexican) z obfitą zawartością.'
+                },
+                {
+                    category: 'chilli-cheese',
+                    categoryLabel: 'CHILLI CHEESE (MEXICAN)',
+                    name: 'CHILLI CHEESE SPECIAL',
+                    price: '40 ZŁ',
+                    badge: 'Special',
+                    desc: 'Specjalna, maksymalna odsłona Chilli Cheese (Mexican) z karty.'
+                },
+
+                // 4. TORTILLA / PITA SOS SEROWE (4 pozycje)
+                {
+                    category: 'serowe',
+                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
+                    name: 'MAŁA',
+                    price: '20 ZŁ',
+                    badge: 'Sos serowy',
+                    desc: 'Mała tortilla lub pita z sosem serowym oraz świeżymi składnikami.'
+                },
+                {
+                    category: 'serowe',
+                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
+                    name: 'XL',
+                    price: '26 ZŁ',
+                    badge: 'Sos serowy',
+                    desc: 'Powiększony wariant XL w tortilli lub picie z sosem serowym.'
+                },
+                {
+                    category: 'serowe',
+                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
+                    name: 'MEGA',
+                    price: '32 ZŁ',
+                    badge: 'Sos serowy',
+                    desc: 'Duża porcja MEGA w tortilli lub picie z wyrazistym sosem serowym.'
+                },
+                {
+                    category: 'serowe',
+                    categoryLabel: 'TORTILLA / PITA SOS SEROWE',
+                    name: 'SPECIAL SEROWE',
+                    price: '38 ZŁ',
+                    badge: 'Special',
+                    desc: 'Specjalny wariant serowy w tortilli lub picie z pełnym zestawem dodatków.'
+                },
+
+                // 5. DANIE OBIADOWE (3 pozycje)
+                {
+                    category: 'obiadowe',
+                    categoryLabel: 'DANIE OBIADOWE',
+                    name: 'TALERZ MAŁY',
+                    price: '28 ZŁ',
+                    badge: 'Na talerzu',
+                    desc: 'Danie obiadowe na małym talerzu z mięsem, frytkami, surówkami i sosem.'
+                },
+                {
+                    category: 'obiadowe',
+                    categoryLabel: 'DANIE OBIADOWE',
+                    name: 'TALERZ ŚREDNI',
+                    price: '35 ZŁ',
+                    badge: 'Na talerzu',
+                    desc: 'Danie obiadowe na średnim talerzu z obfitą porcją składników i dodatków.'
+                },
+                {
+                    category: 'obiadowe',
+                    categoryLabel: 'DANIE OBIADOWE',
+                    name: 'SMAK KEBAB SPECIAL',
+                    price: '40 ZŁ',
+                    badge: 'Special',
+                    desc: 'Firmowe danie obiadowe Smak Kebab Special podawane na talerzu.'
+                },
+
+                // 6. NA GRUBYM (5 pozycji)
+                {
+                    category: 'na-grubym',
+                    categoryLabel: 'NA GRUBYM',
+                    name: 'GRUBY M',
+                    price: '25 ZŁ',
+                    badge: 'Na grubym',
+                    desc: 'Wariant na grubym cieście/pieczywie w rozmiarze M z pełnym nadzieniem.'
+                },
+                {
+                    category: 'na-grubym',
+                    categoryLabel: 'NA GRUBYM',
+                    name: 'GRUBY XL',
+                    price: '30 ZŁ',
+                    badge: 'Na grubym',
+                    desc: 'Większy wariant na grubym w rozmiarze XL z mięsem, warzywami i sosem.'
+                },
+                {
+                    category: 'na-grubym',
+                    categoryLabel: 'NA GRUBYM',
+                    name: 'GRUBY MEGA',
+                    price: '35 ZŁ',
+                    badge: 'Na grubym',
+                    desc: 'Duża porcja na grubym w rozmiarze MEGA dla większego głodu.'
+                },
+                {
+                    category: 'na-grubym',
+                    categoryLabel: 'NA GRUBYM',
+                    name: 'GRUBY AMERYKAŃSKI',
+                    price: '30 ZŁ',
+                    badge: 'Amerykański',
+                    desc: 'Połączenie wariantu na grubym z kompozycją w stylu amerykańskim.'
+                },
+                {
+                    category: 'na-grubym',
+                    categoryLabel: 'NA GRUBYM',
+                    name: 'GRUBY AMERYKAŃSKI (MEGA)',
+                    price: '40 ZŁ',
+                    badge: 'Mega',
+                    desc: 'Największa odsłona wariantu Gruby Amerykański w rozmiarze MEGA.'
+                },
+
+                // 7. KEBAB BOX (3 pozycje)
+                {
+                    category: 'box',
+                    categoryLabel: 'KEBAB BOX',
+                    name: 'KEBAB BOX MAŁY',
+                    price: '23 ZŁ',
+                    badge: 'Box',
+                    desc: 'Poręczny Kebab Box w małym rozmiarze – wygodny na odbiór osobisty.'
+                },
+                {
+                    category: 'box',
+                    categoryLabel: 'KEBAB BOX',
+                    name: 'KEBAB BOX ŚREDNI',
+                    price: '28 ZŁ',
+                    badge: 'Box',
+                    desc: 'Średni Kebab Box z mięsem, dodatkami i sosem w praktycznym opakowaniu.'
+                },
+                {
+                    category: 'box',
+                    categoryLabel: 'KEBAB BOX',
+                    name: 'KEBAB BOX MEGA',
+                    price: '35 ZŁ',
+                    badge: 'Box Mega',
+                    desc: 'Duży Kebab Box MEGA – solidna porcja na wynos prosto z lokalu.'
+                }
+            ];
+
+            const menuGrid = document.getElementById('menu-grid');
+            const menuTabsContainer = document.getElementById('menu-tabs');
+            const menuSearch = document.getElementById('menu-search');
+            const menuTotalCount = document.getElementById('menu-total-count');
+
+            let currentCategory = 'all';
+            let currentSearchQuery = '';
+
+            if (menuTotalCount) {
+                menuTotalCount.textContent = String(menuItems.length);
+            }
+
+            // Renderowanie kart menu na podstawie aktywnej kategorii oraz frazy wyszukiwania
+            function renderMenu() {
+                if (!menuGrid) return;
+                menuGrid.innerHTML = '';
+
+                const query = currentSearchQuery.toLowerCase().trim();
+                const filtered = menuItems.filter(item => {
+                    const matchesCategory = currentCategory === 'all' || item.category === currentCategory;
+                    const matchesSearch = !query ||
+                        item.name.toLowerCase().includes(query) ||
+                        item.categoryLabel.toLowerCase().includes(query) ||
+                        item.price.toLowerCase().includes(query) ||
+                        item.desc.toLowerCase().includes(query);
+                    return matchesCategory && matchesSearch;
+                });
+
+                if (filtered.length === 0) {
+                    const emptyState = document.createElement('div');
+                    emptyState.className = 'col-span-full text-center py-10 bg-brand-card border border-brand-border rounded-2xl px-4';
+                    emptyState.innerHTML = `
+                        <p class="text-gray-300 font-semibold text-lg">Nie znaleziono pasującej pozycji w menu.</p>
+                        <p class="text-gray-400 text-sm mt-1">Zmień filtr lub zadzwoń pod numer <a href="tel:+48739576172" class="text-brand-orange font-bold">739 576 172</a>.</p>
+                    `;
+                    menuGrid.appendChild(emptyState);
+                    return;
+                }
+
+                filtered.forEach(item => {
+                    const badgeHtml = item.badge
+                        ? `<span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-orange/20 text-brand-orange border border-brand-orange/30">${item.badge}</span>`
+                        : '';
+
+                    const card = document.createElement('div');
+                    card.className = 'bg-brand-card border border-brand-border hover:border-brand-orange/50 rounded-2xl p-5 sm:p-6 flex flex-col justify-between transition-all';
+                    card.innerHTML = `
+                        <div>
+                            <div class="flex items-start justify-between gap-3 mb-1.5">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <h3 class="font-display text-xl sm:text-2xl font-bold text-white">${item.name}</h3>
+                                    ${badgeHtml}
+                                </div>
+                                <span class="font-display text-xl sm:text-2xl font-bold text-brand-gold whitespace-nowrap">${item.price}</span>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-brand-orange/90 mb-2">
+                                <i class="fa-solid fa-tag mr-1"></i> ${item.categoryLabel}
+                            </p>
+                            <p class="text-gray-400 text-sm leading-relaxed">${item.desc}</p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between text-xs text-gray-400">
+                            <span>Odbiór osobisty • Plac Wolności 26</span>
+                            <a href="tel:+48739576172" class="text-brand-orange hover:text-brand-gold font-bold inline-flex items-center gap-1.5">
+                                <i class="fa-solid fa-phone"></i> Zamów telefonicznie
+                            </a>
+                        </div>
+                    `;
+                    menuGrid.appendChild(card);
+                });
+            }
+
+            // Początkowe renderowanie wszystkich 28 pozycji
+            renderMenu();
+
+            // Wyszukiwanie na żywo
+            if (menuSearch) {
+                menuSearch.addEventListener('input', (event) => {
+                    currentSearchQuery = event.target.value;
+                    renderMenu();
+                });
+            }
+
+            // Filtrowanie po kategoriach poprzez delegację zdarzeń
+            if (menuTabsContainer) {
+                menuTabsContainer.addEventListener('click', (event) => {
+                    const clickedTab = event.target.closest('.menu-tab');
+                    if (!clickedTab) return;
+
+                    const allTabs = menuTabsContainer.querySelectorAll('.menu-tab');
+                    allTabs.forEach(tab => {
+                        tab.classList.remove('bg-brand-orange', 'text-white');
+                        tab.classList.add('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
+                    });
+
+                    clickedTab.classList.remove('bg-brand-card', 'border', 'border-brand-border', 'text-gray-300');
+                    clickedTab.classList.add('bg-brand-orange', 'text-white');
+
+                    currentCategory = clickedTab.getAttribute('data-category') || 'all';
+                    renderMenu();
+                });
+            }
+
+            // Obsługa podglądu zdjęć (Lightbox)
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            const lightboxClose = document.getElementById('lightbox-close');
+            const galleryCards = document.querySelectorAll('.gallery-card');
+
+            if (lightbox && lightboxImg && lightboxCaption) {
+                galleryCards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        const img = card.querySelector('img');
+                        const caption = card.getAttribute('data-caption') || 'Zdjęcia z lokalu';
+                        if (img) {
+                            lightboxImg.src = img.src;
+                            lightboxCaption.textContent = caption;
+                            lightbox.classList.remove('hidden');
+                        }
+                    });
+                });
+
+                if (lightboxClose) {
+                    lightboxClose.addEventListener('click', () => {
+                        lightbox.classList.add('hidden');
+                    });
+                }
+
+                lightbox.addEventListener('click', (event) => {
+                    if (event.target === lightbox) {
+                        lightbox.classList.add('hidden');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
